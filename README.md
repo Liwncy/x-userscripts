@@ -4,11 +4,9 @@
 
 ## 脚本目录
 
-<!-- 新增脚本时，按 CONTRIBUTING.md 的示例在这里添加表格行，并删除空状态提示。 -->
-目前还没有发布脚本。[开发模板](templates/)仅供创建新脚本使用。
-
 | 脚本 | 适用网站 | 功能 | 安装 |
 | --- | --- | --- | --- |
+| [抖书 · 会话模式](scripts/doushu/) | 抖音网页版 | 用群聊界面浏览作品、播放视频和查看评论（实验版） | [安装](https://raw.githubusercontent.com/Liwncy/x-userscripts/main/scripts/doushu/doushu.user.js) |
 
 ## 安装与使用
 

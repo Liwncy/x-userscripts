@@ -28,7 +28,7 @@ foreach ($file in 'script.user.js', 'README.md') {
 
 ## 发布与更新
 
-首次发布时，在根 README 的脚本目录中删除空状态提示，按下面的格式添加一行。替换示例短名、名称、网站和功能描述。
+首次发布时，在根 README 的脚本目录中按下面的格式添加一行。替换示例短名、名称、网站和功能描述。
 
 ```markdown
 | [示例阅读助手](scripts/example-reader/) | example.com | 调整正文宽度 | [安装](https://raw.githubusercontent.com/Liwncy/x-userscripts/main/scripts/example-reader/example-reader.user.js) |
